@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Areeba Ameen, Data Entry Operator</title>
+    <meta
+      name="claude:search"
+      content="Portfolio of Areeba Ameen for data entry work. Shows skills, an Excel project with a credit and debit ledger and monthly summary, and education."
+    />
+    <style>
+      :root {
+        --bg: #f6f8f7;
+        --card: #fff;
+        --ink: #14231d;
+        --mute: #55685f;
+        --line: #cddbd3;
+        --accent: #17603f;
+        color-scheme: light;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #101915;
+          --card: #17231e;
+          --ink: #e6efea;
+          --mute: #a3b7ad;
+          --line: #2d4238;
+          --accent: #6fd0a1;
+          color-scheme: dark;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #101915;
+        --card: #17231e;
+        --ink: #e6efea;
+        --mute: #a3b7ad;
+        --line: #2d4238;
+        --accent: #6fd0a1;
+        color-scheme: dark;
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: auto;
+        padding: 40px 20px;
+      }
+      header {
+        border-bottom: 3px solid var(--accent);
+        padding-bottom: 20px;
+      }
+      h1 {
+        font-size: 2.6rem;
+        margin: 0;
+        line-height: 1.1;
+      }
+      h2 {
+        margin: 36px 0 10px;
+        color: var(--accent);
+        font-size: 1.3rem;
+      }
+      p {
+        max-width: 65ch;
+      }
+      .wrap {
+        overflow-x: auto;
+        background: var(--card);
+        border: 1px solid var(--line);
+        margin: 12px 0;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.9rem;
+        font-variant-numeric: tabular-nums;
+      }
+      th,
+      td {
+        border: 1px solid var(--line);
+        padding: 7px 10px;
+        text-align: left;
+        white-space: nowrap;
+      }
+      th {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Areeba Ameen</h1>
+        <p>
+          Data Entry Operator in Faisalabad. BS Information Technology graduate
+          with a focus on accurate, well-organised and confidential record
+          keeping.
+        </p>
+        <p>Email: <a href="mailto:userareeba5@gmail.com" style="color: var(--accent)">userareeba5@gmail.com</a></p>
+        <p>Phone: <a href="tel:+92 346 6202974" style="color: var(--accent)">+92 346 6202974</a></p>
+      </header>
+      <h2>What I can do</h2>
+      <ul>
+        <li>Enter and maintain data in MS Excel</li>
+        <li>Record Credit and Debit entries with a running balance</li>
+        <li>Check data for errors and duplicate IDs</li>
+        <li>Prepare monthly summary reports</li>
+      </ul>
+      <h2>Excel project: transaction ledger</h2>
+      <p>
+        A ledger of 12 transactions. It uses running balance formulas, data
+        validation to block negative amounts, a COUNTIF check for duplicate IDs,
+        and SUMIFS for monthly totals.
+      </p>
+      <h3>All 12 ledger entries (PKR)</h3>
+      <div class="wrap">
+        <table>
+          <tr>
+            <th>Date</th>
+            <th>ID</th>
+            <th>Account</th>
+            <th>Credit</th>
+            <th>Debit</th>
+            <th>Balance</th>
+          </tr>
+          <tr>
+            <td>05 Oct</td>
+            <td>TXN-1001</td>
+            <td>City General Store</td>
+            <td>69,000</td>
+            <td>0</td>
+            <td>69,000</td>
+          </tr>
+          <tr>
+            <td>11 Oct</td>
+            <td>TXN-1002</td>
+            <td>Al Noor Traders</td>
+            <td>9,000</td>
+            <td>0</td>
+            <td>78,000</td>
+          </tr>
+          <tr>
+            <td>13 Oct</td>
+            <td>TXN-1003</td>
+            <td>Madina Foods</td>
+            <td>0</td>
+            <td>30,000</td>
+            <td>48,000</td>
+          </tr>
+          <tr>
+            <td>21 Oct</td>
+            <td>TXN-1004</td>
+            <td>City General Store</td>
+            <td>13,000</td>
+            <td>0</td>
+            <td>61,000</td>
+          </tr>
+          <tr>
+            <td>02 Nov</td>
+            <td>TXN-1005</td>
+            <td>Crescent Textiles</td>
+            <td>16,000</td>
+            <td>0</td>
+            <td>77,000</td>
+          </tr>
+          <tr>
+            <td>03 Nov</td>
+            <td>TXN-1006</td>
+            <td>Al Noor Traders</td>
+            <td>0</td>
+            <td>30,000</td>
+            <td>47,000</td>
+          </tr>
+          <tr>
+            <td>18 Nov</td>
+            <td>TXN-1007</td>
+            <td>Al Noor Traders</td>
+            <td>77,000</td>
+            <td>0</td>
+            <td>124,000</td>
+          </tr>
+          <tr>
+            <td>27 Nov</td>
+            <td>TXN-1008</td>
+            <td>Crescent Textiles</td>
+            <td>33,000</td>
+            <td>0</td>
+            <td>157,000</td>
+          </tr>
+          <tr>
+            <td>02 Dec</td>
+            <td>TXN-1009</td>
+            <td>Crescent Textiles</td>
+            <td>0</td>
+            <td>6,000</td>
+            <td>151,000</td>
+          </tr>
+          <tr>
+            <td>04 Dec</td>
+            <td>TXN-1010</td>
+            <td>Madina Foods</td>
+            <td>79,000</td>
+            <td>0</td>
+            <td>230,000</td>
+          </tr>
+          <tr>
+            <td>12 Dec</td>
+            <td>TXN-1011</td>
+            <td>City General Store</td>
+            <td>11,000</td>
+            <td>0</td>
+            <td>241,000</td>
+          </tr>
+          <tr>
+            <td>19 Dec</td>
+            <td>TXN-1012</td>
+            <td>Crescent Textiles</td>
+            <td>0</td>
+            <td>5,000</td>
+            <td>236,000</td>
+          </tr>
+        </table>
+      </div>
+      <h3>Monthly summary (PKR)</h3>
+      <div class="wrap">
+        <table>
+          <tr>
+            <th>Month</th>
+            <th>Credit</th>
+            <th>Debit</th>
+            <th>Net</th>
+          </tr>
+          <tr>
+            <td>Oct 2026</td>
+            <td>91,000</td>
+            <td>30,000</td>
+            <td>61,000</td>
+          </tr>
+          <tr>
+            <td>Nov 2026</td>
+            <td>126,000</td>
+            <td>30,000</td>
+            <td>96,000</td>
+          </tr>
+          <tr>
+            <td>Dec 2026</td>
+            <td>90,000</td>
+            <td>11,000</td>
+            <td>79,000</td>
+          </tr>
+          <tr>
+            <td>Total</td>
+            <td>307,000</td>
+            <td>71,000</td>
+            <td>236,000</td>
+          </tr>
+        </table>
+      </div>
+      <h2>Education</h2>
+      <p>
+        BS Information Technology, Virtual University of Pakistan, 2022–2026<br />I.C.S,
+        Faisalabad Board, 2019–2021<br />Matriculation, Faisalabad Board,
+        2017–2019
+      </p>
+    </main>
+  </body>
+</html>
